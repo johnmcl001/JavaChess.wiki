@@ -1,4 +1,4 @@
-# Java Chess
+# Introduction
 
 ## Goal
 Java chess is a project to help practice programming in Java as well as OOP and project specification and iteration. It will allow for a 2 player game of chess following conventional chess rules and piece movements. A tentative roadmap is laid out as follows:
